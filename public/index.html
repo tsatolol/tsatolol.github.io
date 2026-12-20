@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>tsatolol｜AIエンジニア・データサイエンティスト</title>
+  <title>デジタルワークス SATO｜AIエンジニア・データサイエンティスト</title>
   <meta name="description" content="データ分析・AI導入・機械学習モデル開発・ダッシュボード構築・技術顧問。中小企業の規模と予算に合わせて、AIエンジニア・データサイエンティストが伴走します。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,19 +45,20 @@
     /* header */
     .site-header { padding: 28px 0; }
     .site-header .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-    .logo { font-weight: 700; font-size: 20px; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; }
-    .site-header a.mail { font-size: 15px; font-weight: 500; }
+    .logo { font-weight: 700; font-size: 20px; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+    .site-header a.mail { font-size: 15px; font-weight: 500; white-space: nowrap; }
 
     /* hero */
     .hero { padding: 88px 0 112px; }
     .role { margin: 0 0 20px; color: var(--slate); font-size: 15px; font-weight: 500; }
     .hero h1 {
       margin: 0 0 28px;
-      font-size: clamp(36px, 6.4vw, 72px);
+      font-size: clamp(28px, 6.4vw, 72px);
       line-height: 1.35;
       font-weight: 700;
       letter-spacing: 0.01em;
     }
+    .hero h1 span { display: inline-block; }
     .hero p.lead { margin: 0 0 40px; color: var(--slate); max-width: 32em; font-size: 18px; }
     .btn {
       display: inline-block;
@@ -131,6 +132,8 @@
 
     @media (max-width: 860px) {
       .hero { padding: 40px 0 72px; }
+      .logo { font-size: 17px; }
+      .site-header a.mail { font-size: 14px; }
       .worries, .cases { grid-template-columns: 1fr; }
       .services div { grid-template-columns: 1fr; gap: 6px; }
       .steps { grid-template-columns: 1fr; gap: 28px; }
@@ -144,7 +147,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="#">tsatolol</a>
+      <a class="logo" href="#">デジタルワークス SATO</a>
       <a class="mail" href="#contact">お問い合わせ</a>
     </div>
   </header>
@@ -153,7 +156,7 @@
     <section class="hero">
       <div class="wrap">
         <p class="role">AIエンジニア・データサイエンティスト</p>
-        <h1>勘と経験に、<br>データという根拠を。</h1>
+        <h1><span>勘と経験に、</span><span>データという根拠を。</span></h1>
         <p class="lead">データ分析、AIの導入、機械学習モデルの開発、ダッシュボードづくりまで。中小企業の規模と予算に合わせて、必要な分だけ私の時間をご提供します。</p>
         <a class="btn" href="#contact">メールで相談する</a>
       </div>
@@ -268,7 +271,7 @@
   </main>
 
   <footer>
-    <div class="wrap">© 2026 tsatolol</div>
+    <div class="wrap">© 2026 デジタルワークス SATO</div>
   </footer>
 
 </body>
